@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one dramatic, funny line in the voice of a houseplant nobody has watered.","engines":{"node":">=22.6"},"main":"main.ts","name":"drama-houseplant","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
